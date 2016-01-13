@@ -6,7 +6,7 @@ Tất cả những thuê bao Vinaphone trả trước còn đang hoạt động 
 Phạm vi:
 Áp dụng cho người dùng trên toàn quốc.
 Cú pháp [đăng ký gói cước 50K của Vinaphone](http://4gvinaphone.com.vn/goi-cuoc-3g-vinaphone-50k-thang.html):
-Quý khách vui lòng soạn tin nhắn: DK1 M50 gửi đến [Đang cập nhật].
+Quý khách vui lòng soạn tin nhắn: DK1 M50 gửi đến 7089
 Phí đăng ký:
 Với phí đăng ký thành công gói cước là: 50.000đ/tháng.
 Ưu đãi của gói 3G 50,000đ Vinaphone:
