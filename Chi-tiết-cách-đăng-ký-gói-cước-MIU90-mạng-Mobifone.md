@@ -1,6 +1,6 @@
 Các bạn [dang ky goi Miu90 Mobifone](http://dichvumobile.vn/dang-ky-3g-goi-cuoc-miu90-mobifone.html) chỉ với cước phí khá rẻ là 90.000đ/tháng, sẽ nhận được lưu lượng lên đến 1GB data, được sử dụng trong 30 ngày. Đây là gói cước 3g Mobifone trọn gói dung lượng trong tháng. Vì vậy mọi người thỏa mái sử dụng mà không lo phát sinh cước phí ngoài. Bài viết này mình sẽ Hướng dẫn chi tiết cách đăng ký gói MIU90 cho Mobifone giúp bạn nắm thông tin chính xác nhất nhé.
 
-**Chi tiết cách [đăng ký MIU]()http://dichvumobile.vn/dang-ky-goi-cuoc-3g-miu-mobifone.html90 của Mobifone**
+**Chi tiết cách [đăng ký MIU](http://dichvumobile.vn/dang-ky-goi-cuoc-3g-miu-mobifone.html)90 của Mobifone**
 Gói cước Miu90 đáp ứng nhu cầu sử dụng internet thường xuyên trong tháng với 1GB data ưu đãi bạn có thể thỏa mái truy cập internet để cập nhật thông tin, sự kiện nỏng hổi diễn ra hằng ngày, chơi game, lướt Fcebook mỏi tay. Với MIU90 bạn hãy gạt bỏ nỗi lo mang tên phí phát sinh và vô từ trải nghiệm dịch vụ 3g Mobifone tốc độ cao mỗi ngày.
 Đối tượng sử dụng Miu90:
 + Thuê bao Mobifone đang hoạt động ổn định.
@@ -13,4 +13,4 @@ Cách đăng ký gói Miu90 Mobifone:
 – Soạn tin: MPS1 MIU90 gửi 9084  (hoàn toàn miễn phí )
 – Sau khi xác nhận đăng ký thành công bạn hãy tắt thiết bị di động và khởi động lại để hệ thống cập nhật thông tin.
 – Để kiểm tra data còn lại của gói soạn: DATA gửi 999.
-Bạn đã sẵn sàng để mang cả thế giới internet nhiều màu sắc về chiếc điện thoại của bạn chưa, còn chần chừ gì nữa hãy them khảo [huong dang ky 3g mobifone](http://dichvumobile.vn/dang-ky-3g-mobifone.html)gói Miu90 của Mobifone  để tẩn hưởng thế giới internet muôn màu ở bất cứ nơi đâu. 
+Bạn đã sẵn sàng để mang cả thế giới internet nhiều màu sắc về chiếc điện thoại của bạn chưa, còn chần chừ gì nữa hãy them khảo [huong dang ky 3g mobifone](http://dichvumobile.vn/dang-ky-3g-mobifone.html) gói Miu90 của Mobifone  để tẩn hưởng thế giới internet muôn màu ở bất cứ nơi đâu. 
