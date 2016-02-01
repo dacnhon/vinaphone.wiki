@@ -1,5 +1,7 @@
 Quý khách [đăng ký Ez120 Vinaphone](http://4gvinaphone.com.vn/dang-ky-goi-ez120-vinaphone.html) chỉ với cước phí 120.000đ/tháng, sẽ nhận được lưu lượng lên đến 1.5GB data, được sử dụng trong 1 tháng. Đây là gói cước 3g Vinaphone giới hạn lưu lượng trong tháng. Vì vậy mọi người thường xuyên kiểm tra dung lượng để tránh phát sinh cước phí ngoài. Bài viết này mình sẽ Hướng dẫn chi tiết cách đăng ký gói cước 3g Ez120 của Vinaphone giúp bạn nắm rõ hơn nhé.
 ![](http://4gvinaphone.com.vn/wp-content/uploads/2016/01/dang-ky-goi-ez120-vinaphone.jpg)
+
+
 HD cách [dang ky goi 3g vinaphone](http://4gvinaphone.com.vn/cach-dang-ky-3g-vinaphone.html) gói cước 3g Ez120
 – Đối tượng được đăng ký:
 + Tất cả những thuê bao Ezcom Vinaphone trên toàn quốc.
