@@ -12,7 +12,7 @@ Nội dung ưu đãi sim Tám của Mobifone:
 – Thuê bao phát sinh bao nhiêu phút ngoại mạng trong tháng này thì sẽ được tặng bấy nhiêu phút gọi nội mạng Mobifone trong tháng kế tiếp.
 3. [Sim tam](http://dangky3g.net/uu-dai-goi-thoai-cuc-lon-tu-ctkm-sim-tam-mobifone/) nạp tiền tặng SMS:
 – Thuê bao thực hiện nạp thẻ có mệnh giá từ 20.000đ trở lên sẽ được Mobifone tặng 100 tin nhắn nội mạng, được dùng trong 02 ngày kể từ ngày nạp thẻ.
-– Cú pháp kiểm tra tin nhắn miễn phí: *101# OK hoặc Gọi.
+– Cú pháp kiểm tra tin nhắn miễn phí:  OK hoặc Gọi.
 – Để kiểm tra thông tin khuyến mãi cho sim tám của Mobifone, bạn hãy soạn: KT_TAM gửi đến 789, (phí 500đ/lần).
 Giá bán [sim 3g mobifone khuyen mai](http://sim3gvivu.com/sim-3g-mobifone)
 Nếu bạn thuộc các tỉnh thành trên thì hãy đến ngay các trung tâm giao dịch Mobifone gần nhất để đăng ký hòa mạng sim Tám Mobifone và nhận những ưu đãi cực kỳ hấp dẫn từ nhà mạng nhé. Hãy LH đến số tổng đài Mobifone để biết thêm chi tiết. Chúc các bạn thành công!
