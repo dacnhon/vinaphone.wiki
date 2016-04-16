@@ -1,6 +1,6 @@
 Khách hàng [đăng ký 3g gói 3MIU Mobifone](http://dichvumobile.vn/dang-ky-3g-goi-cuoc-3miu-mobifone.html) chỉ với giá cước rất hợp lý là 210.000đ/tháng, sẽ nhận được lưu lượng lên đến 780MB data lưu lượng tốc độ tối đa mỗi tháng, được sử dụng trong 3 tháng. Đây là gói cước 3g Mobifone trọn gói dung lượng trong tháng. Vì vậy bạn thỏa mái dùng mà không lo phát sinh cước phí vượt gói. Bài viết này mình sẽ Chi tiết cách đăng ký gói cước 3g 3MIU mạng Mobifone giúp quý khách nắm thông tin chính xác nhất nhé.
 
-**Cách [dang ky 3g] goi 3MIU mạng Mobifone **
+*Cách [dang ky 3g] goi 3MIU mạng Mobifone *
 
 – Giá gói: 210.000đ/lần đăng ký.
 – Data ưu đãi: 780MB tốc độ cao.
