@@ -1,6 +1,7 @@
 Hiện tại có rất nhiều người dùng của Vinaphone đang thắc mắt về thuê bao EzCom Vinaphone, chưa biết là đây là sim gì, có giống như sim di động thông thường hay không. Vậy sim EzCom Vinaphone là gì? [Thuê bao EzCom Vinaphone là gì](http://sim3gvivu.com/thue-bao-sim-ezcom-vinaphone-la-gi.html)? Sau đây tôi sẽ thông tin chi tiết về sim ezcom vinaphone, giúp các bạn hiểu rõ hơn về sim EzCom và thuê bao EzCom của Vinaphone nhé.
 
 Thuê bao EzCom Vinahphone có chức năng gì?
+
 – [Sim Ezcom cua Vinaphone](http://sim3gvivu.com/sim-3g-vinaphone) là sim 3G, sim data có chức năng dùng để truy cập mạng internet trên các thiết bị như Ipad, Laptop, Tablet, Smartphone, USB 3G, Bộ phát Wifi,… Đây là một trong hai loại sim mà nhà mạng đang cung cấp bên cạnh sim nghe gọi thông thường.
 
 – Thuê bao Ezcom Vinaphone không có chức năng nghe gọi mà chỉ dùng để lướt web trên các thiết bị chuyên dùng bằng sóng 3G.
