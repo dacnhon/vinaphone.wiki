@@ -4,7 +4,7 @@ Vì vậy mọi người thỏa mái dùng mà không lo phát sinh cước phí
 
 Hướng dẫn [cách đăng ký 3g Mobifone](http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/) gói MIU:
 
-– Cước phí [dang ky 3g mobi](http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/): Chỉ 70.000đ/lần
+– Cước phí: Chỉ 70.000đ/lần
 
 – Thời hạn sử dụng: 30 ngày kể từ ngày đăng ký thành công.
 
