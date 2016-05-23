@@ -28,4 +28,4 @@ Khi sử dụng hết dung lượng của gói cước 3M70 thì hệ thống s�
 
 – Gói Max35: Mua thêm 1GB tốc độ cao với giá 35.000đ.
 
-Vậy là quá trình sử dụng internet trên điện thoại trong 3 tháng đã được chuẩn bị đầy đủ rồi đấy. Hãy liên hệ đến số (tong dai Mobifone](http://dangky3g.net/thong-tin-tong-dai-cham-soc-khach-hang-cua-mobifone/) - 9090 để được giải đáp mọi thắc mắc. Chúc quý khách đăng ký gói 3M70 của Mobifone thành công và có thật nhiều niềm vui khi sử dụng dịch vụ 3G Mobifone nhé.
+Vậy là quá trình sử dụng internet trên điện thoại trong 3 tháng đã được chuẩn bị đầy đủ rồi đấy. Hãy liên hệ đến số [tong dai Mobifone](http://dangky3g.net/thong-tin-tong-dai-cham-soc-khach-hang-cua-mobifone/) - 9090 để được giải đáp mọi thắc mắc. Chúc quý khách đăng ký gói 3M70 của Mobifone thành công và có thật nhiều niềm vui khi sử dụng dịch vụ 3G Mobifone nhé.
