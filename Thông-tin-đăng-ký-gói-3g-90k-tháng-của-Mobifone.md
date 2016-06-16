@@ -1,4 +1,4 @@
-Mọi người có nhu cầu sử dụng dịch vụ 3G ở mức dưới 100k/tháng thì các gói 3G Mobifone 90k/tháng sau đây là sự chọn lựa không thể bỏ qua. Khi đăng ký 3G Mobifone 90k/tháng, khách hàng sẽ nhận được lưu lượng data 3G tốc độ tối đa vừa đủ để sử dụng trong 30 ngày. Sau đây dangky3g.net chia sẽ hướng dẫn cách đăng ký gói 90.000đ/tháng của Mobifone giúp bạn nắm rõ thông tin nhé.
+Mọi người có nhu cầu sử dụng dịch vụ 3G ở mức dưới 100k/tháng thì các gói 3G Mobifone 90k/tháng sau đây là sự chọn lựa không thể bỏ qua. Khi [dang ky 3G Mobiphone](http://dangky3g.net/dang-ky-dich-vu-3g-cho-mobifone/) 90k/tháng, khách hàng sẽ nhận được lưu lượng data 3G tốc độ tối đa vừa đủ để sử dụng trong 30 ngày. Sau đây dangky3g.net chia sẽ hướng dẫn cách đăng ký gói 90.000đ/tháng của Mobifone giúp bạn nắm rõ thông tin nhé.
 
 Cú pháp đăng ký [goi 3g Mobifone 90.000đ/tháng](http://dangky3g.net/dang-ky-goi-3g-mobifone-90k-1thang/) 
 
