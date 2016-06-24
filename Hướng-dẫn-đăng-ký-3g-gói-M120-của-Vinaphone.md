@@ -20,7 +20,7 @@ Hướng dẫn đăng ký [gói 3g Vinaphone](http://dangky3g.net/dang-ky-dich-v
 
 – Thuê bao nên tắt 3G trên thiết bị mỗi khi không dùng đến nữa, vì các ứng dụng có thể chạy nền gây tiêu tốn tài nguyên gói.
 
-- Điện thoại bạn phải hỗ trợ [cách cài đặt 3g vinaphone] mới có thể đăng ký sử dụng g1oi m120.
+- Điện thoại bạn phải hỗ trợ [cách cài đặt 3g vinaphone](http://dangky3g.net/cach-cai-dat-3g-vinaphone) mới có thể đăng ký sử dụng g1oi m120.
 
 – Để tra cứu thường xuyên lưu lượng data hiệu lực từ gói, tránh trường hợp phát sinh cước vượt gói ngoài ý muốn, thuê bao soạn tin nhắn: DATA gửi 888.
 
