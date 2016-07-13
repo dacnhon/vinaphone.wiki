@@ -7,7 +7,7 @@ Thông tin đăng ký gói 3g D250 Vinaphone
 
 + Ngay sau đó, tổng đài 1543 sẽ phàn hồi tin nhắn yêu cầu xác nhận, thuê bao vui lòng soạn Y <Mã xác nhận> gửi 1543 để hoàn tất việc đăng ký (miễn phí tin nhắn).
 
-Xem:[đăng kí mimax vina](http://dichvumobile.vn/dang-ky-goi-cuoc-max-3g-vinaphone.html) ưu đãi 600MB
+Xem: [đăng kí mimax vina](http://dichvumobile.vn/dang-ky-goi-cuoc-max-3g-vinaphone.html) ưu đãi 600MB
 
 Sau khi đăng ký thành công gói cước D250, khách hàng sẽ được nhận ngay lên đến 3GB tốc độ cao vào tài khoản đầu mỗi tháng, cộng liên tục trong vòng 6 tháng. Đồng thời số lưu lượng tốc độ cao còn lại nếu chưa sử dụng hết sẽ không được cộng dồn vào các tháng kế tiếp.
 
