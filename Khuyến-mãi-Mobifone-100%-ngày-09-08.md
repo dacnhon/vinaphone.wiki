@@ -1,7 +1,7 @@
 Mobifone đang tổ chức [chương trình khuyến mãi data Mobifone ngày 9/8](http://dichvumobile.vn/mobifone-khuyen-mai-100-dung-luong-data-fast-connetc-ngay-982016.html), tặng lên đến 100% dung lượng áp dụng cho thuê bao trả trước, trên phạm vi toàn quốc. Khuyến mãi nạp thẻ Mobifone đợt này với mục đích hỗ trợ cho các thuê bao nạp thật nhiều chi phí để thỏa mái sử dụng các dịch vụ tiện ích từ nhà mạng.
 
 
-Chi tiết khuyến mãi Mobifone tặng 50% ngày 9-8-2016
+Chi tiết khuyến mãi Mobifone tặng 100% ngày 9-8-2016
 Để đăng ký các gói cước 3G Fast Connetc Mobifone trong ngày 9/8/2016 bạn chỉ cần soạn tin nhắn với cú pháp rất đơn giản: DKV <tên gói> gửi 9084. [Đăng ký 3g Mobi](http://dichvumobile.vn/dang-ky-3g-mobifone.html)thành công bạn sẽ nhận ngay ưu đãi siêu khủng từ nhà mạng  cụ thể như sau:
 – Tặng ngay 100% dung lượng gói 3G Fast Connetc đăng ký trong thời gian khuyến mãi với cước phí gói không thay đổi.
 + Ví dụ: Bạn đăng ký gói 3G F70 Mobifone, thông thường dung lượng data ưu đãi của gói cước là 7GB, trong chương trình khuyến mãi lần này dung lượng sẽ được nhân đôi lên đến 14GB data tóc độ cao.
