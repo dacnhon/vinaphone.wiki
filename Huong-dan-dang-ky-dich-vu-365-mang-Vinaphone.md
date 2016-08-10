@@ -23,6 +23,7 @@ Các tiện ích từ dịch vụ giải trí 365 Vinaphone:
 – Tham gia dịch vụ, khách hàng cũng có thể tương tác trực tiếp với chương trình thông qua trổ tài dự đoán và có cơ hội sở hữu 01 Máy tính bảng iPad Air 32GB Wifi Cellular trị giá 18.000.000đ mỗi tuần.
 
 + Để dự đoán, soạn: DD <Đáp án> <Số người dự đoán đúng> gửi 1573.
+
 Để hỗ trợ quá trình theo dõi, sử dụng dịch vụ được diễn ra trọn vẹn, [các gói cước 3G Vinaphone](http://dichvuvinaphone.com/cac-goi-cuoc-3g-cua-vinaphone/) ưu đãi nhất sẽ là sự lựa chọn đúng đắn. Với mức cước không đổi cùng lưu lượng data ưu đãi lớn, khách hàng sẽ có nhiều cơ hội hơn để khám phá những tiện ích hấp dẫn trên di động của mình hàng tháng.
 
 Chúc quý khách hàng đăng ký thành công và có những phút giây thư giãn cùng dịch vụ giải trí 365 Vinaphone, tổng đài cskh Vinaphone là 9191, các thuê bao hãy gọi đến số này khi cần hỗ trợ nhé.
