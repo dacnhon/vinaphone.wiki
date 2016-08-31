@@ -1,7 +1,7 @@
-Hiện nay, VNPT đang cung cấp các gói 3G ưu đãi áp dụng cho tất cả đối tượng khách hàng trong đó gói Max120 được nhiều người dùng quan tâm nhất. Các bạn đăng ký [goi cuoc Max120 Vinaphone](http://4gvinaphone.com.vn/dang-ky-goi-m120-vinaphone-120k.html) chỉ với giá cước rất ưu đãi là 120.000đ/tháng, sẽ nhận được dung lượng lên đến 1,5GB data dung lượng tốc độ tối đa, được sử dụng trong 30 ngày. Đây là gói cước 3G trọn gói áp dụng cho khách hàng có nhu cầu dùng thường xuyên, vì vậy thuê bao có thể thỏa mái dùng phục vụ cho nhu cầu của mình mà không lo phát sinh cước phí ngoài. 
+Hiện nay, VNPT đang cung cấp các gói 3G ưu đãi áp dụng cho tất cả đối tượng khách hàng trong đó gói M120 được nhiều người dùng quan tâm nhất. Các bạn đăng ký [goi cuoc M120 Vinaphone](http://4gvinaphone.com.vn/dang-ky-goi-m120-vinaphone-120k.html) chỉ với giá cước rất ưu đãi là 120.000đ/tháng, sẽ nhận được dung lượng lên đến 1,5GB data dung lượng tốc độ tối đa, được sử dụng trong 30 ngày. Đây là gói cước 3G trọn gói áp dụng cho khách hàng có nhu cầu dùng thường xuyên, vì vậy thuê bao có thể thỏa mái dùng phục vụ cho nhu cầu của mình mà không lo phát sinh cước phí ngoài. 
 
 
-Hướng dẫn đăng ký gói cước Max120 Vinaphone 
+Hướng dẫn đăng ký gói cước M120 Vinaphone 
 
 – Giá cước: 120.000đ.
 
