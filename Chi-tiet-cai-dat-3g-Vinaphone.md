@@ -27,7 +27,7 @@ Cách 2: Cấu hình GPRS Vinaphone thủ công:
 
 Sau đó điền các thông số tương ứng:
 
-+ Địa chỉ site: http://wap.vinaphone.vnn.vn
++ Địa chỉ site: wap.vinaphone.vnn.vn
 
 + Security: OFF
 
