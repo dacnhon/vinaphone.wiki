@@ -35,4 +35,4 @@ Cú pháp hỗ trợ khi sử dụng gói cước 3G Max200:
 
 – Để hủy gói cước Max200 khi nhu cầu sử dụng không còn hoặc muốn chuyển đổi sử dụng gói 3G khác, bạn soạn: HUY MAX200 gửi 888.
 
-Max200 Vinaphone là một gói cước 3G với dung lượng lớn được những thuê bao thường xuyên sử dụng mạng vô cùng ưa chuộng. Và nếu bạn đang chưa đăng ký 3G hoặc gói cước 3G hiện tại của bạn vẫn chưa đáp ứng được nhu cầu sử dụng, hãy tham khảo đăng ký gói [Max200 Vinaphon](http://didong.over-blog.com/2016/09/cach-dang-ky-goi-cuoc-3g-max200-cua-vinaphone.html) ngay để tránh việc bị trừ phí sử dụng ngoài mong muốn hoặc mua thêm dung lượng với chi phí lớn nhé.
+Max200 Vinaphone là một gói cước 3G với dung lượng lớn được những thuê bao thường xuyên sử dụng mạng vô cùng ưa chuộng. Và nếu bạn đang chưa đăng ký 3G hoặc gói cước 3G hiện tại của bạn vẫn chưa đáp ứng được nhu cầu sử dụng, hãy tham khảo đăng ký gói [Max200 Vinaphone](http://didong.over-blog.com/2016/09/cach-dang-ky-goi-cuoc-3g-max200-cua-vinaphone.html) ngay để tránh việc bị trừ phí sử dụng ngoài mong muốn hoặc mua thêm dung lượng với chi phí lớn nhé.
