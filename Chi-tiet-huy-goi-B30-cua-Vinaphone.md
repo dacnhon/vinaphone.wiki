@@ -1,4 +1,4 @@
-Vinaphone đang triển khai gói khuyến mãi B30 với ưu đãi vô cùng hấp dẫn. Khi tham gia đăng ký gói B30 Vinaphone, khách hàng sẽ nhận được ưu đãi: 100 phút gọi thoại nội mạng, 100 tin nhắn, 300MB data, giúp quý khách sử dụng thỏa mái mà vẫn tiết kiệm cước phí phát sinh hàng tháng. Tuy nhiên, sau một thời gian đăng ký sử dụng, bạn muốn [hủuy goi B30 Vinaphone](http://4gvinaphone.com.vn/huy-goi-b30-vinaphone.html) để tiết kiệm chi phí. Bài viết dưới đây 4gvinaphone.com,vn sẽ thông tin cách hủy gói gói B30 Vinaphone đơn giản nhất nhé.
+Vinaphone đang triển khai gói khuyến mãi B30 với ưu đãi vô cùng hấp dẫn. Khi tham gia đăng ký gói B30 Vinaphone, khách hàng sẽ nhận được ưu đãi: 100 phút gọi thoại nội mạng, 100 tin nhắn, 300MB data, giúp quý khách sử dụng thỏa mái mà vẫn tiết kiệm cước phí phát sinh hàng tháng. Tuy nhiên, sau một thời gian đăng ký sử dụng, bạn muốn [huy goi B30 Vinaphone](http://4gvinaphone.com.vn/huy-goi-b30-vinaphone.html) để tiết kiệm chi phí. Bài viết dưới đây 4gvinaphone.com,vn sẽ thông tin cách hủy gói gói B30 Vinaphone đơn giản nhất nhé.
 
 Hướng dẫn cách hủy gói B30 Vinaphone
 
