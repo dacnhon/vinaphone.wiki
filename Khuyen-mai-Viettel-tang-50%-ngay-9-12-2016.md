@@ -1,4 +1,4 @@
-Viettel đã chính thức công bố tổ chức chương trình khuyến mãi nạp thẻ Viettel ngày 9/12, tặng lên đến 50% giá trị thẻ chỉ áp dụng cho thuê bao trả trước nhận được tin nhắn và được áp dụng trên phạm vi cả nước. Bài biết sau đây dangky3g.net sẽ thông tin chi tiết về chương trình khuyến mãi nạp thẻ của Viettel ngày 9/12/2016 để mọi người nắm rõ hơn nhé.
+Viettel đã chính thức công bố tổ chức chương trình khuyến mãi nạp thẻ Viettel ngày 9/12, tặng lên đến 50% giá trị thẻ chỉ áp dụng cho thuê bao trả trước nhận được tin nhắn và được áp dụng trên phạm vi cả nước. Bài biết sau đây dangky3g.net sẽ thông tin chi tiết về chương trình [khuyen mai Viettel tang 50% ngay 9/12/2016](http://dangky3g.net/viettel-khuyen-mai-50-gia-tri-the-nap-trong-ngay-09122016/) để mọi người nắm rõ hơn nhé.
 
 Viettel khuyến mãi 50% ngày 9/12/2016
 
