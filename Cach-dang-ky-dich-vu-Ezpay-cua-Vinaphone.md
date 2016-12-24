@@ -22,6 +22,6 @@ Hướng dẫn sử dụng dịch vụ Ezpay cho thuê bao Vinaphone:
 
 – Để đổi mật khẩu tài khoản Ezpay soạn MK <Mật khẩu cũ> <Mật khẩu mới> gửi 9888.
 – Trường hợp quên mật khẩu, lấy lại bằng cách soạn RESET MK gửi 9888.
-– Để thanh toán cước soạn PAY <Mật khẩu> <Số tiền> <Số thuê bao cần thanh toán> gửi 9888.
-– Để chuyển tiền soạn CT <Mật khẩu> <Số tiền> <Số thuê bao nhận> gửi 9888.
+– Để thanh toán cước soạn PAY Mật khẩu Số tiền Số thuê bao cần thanh toán gửi 9888.
+– Để chuyển tiền soạn CT Mật khẩu Số tiền Số thuê bao nhận gửi 9888.
 Với những thông tin chi tiết trên, giờ thì bạn đã hiểu hơn về dịch vụ [Ezpay Vinaphone](http://didong.over-blog.com/2016/12/dang-ky-dich-vu-ezpay-vinaphone.html) rồi đúng không nào. Đừng quên bỏ túi bài viết này và chia sẻ cho mọi người cùng biết để thanh toán cước trả sau trên thuê bao của mình nhé. Cảm ơn đã theo dõi bài viết, chúc quý khách hàng một ngày làm việc và học tập hiệu quả.
