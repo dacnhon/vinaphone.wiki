@@ -19,6 +19,7 @@ Hướng dẫn sử dụng dịch vụ Ezpay cho thuê bao Vinaphone:
 – Để tra lịch sử giao dịch:
 + Qua sms soạn: GD gửi 9888.
 + Qua USSD bấm *101*1#OK.
+
 – Để đổi mật khẩu tài khoản Ezpay soạn MK <Mật khẩu cũ> <Mật khẩu mới> gửi 9888.
 – Trường hợp quên mật khẩu, lấy lại bằng cách soạn RESET MK gửi 9888.
 – Để thanh toán cước soạn PAY <Mật khẩu> <Số tiền> <Số thuê bao cần thanh toán> gửi 9888.
