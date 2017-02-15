@@ -1,0 +1,14 @@
+Nhà mạng đang triển khai chương trình [Mobifone khuyen mai the nap ngay 15/2/2017](http://dangky3g.net/mobifone-khuyen-mai-50-gia-tri-the-nap-co-dieu-kien-ngay-1522017/), với ưu đãi cộng lên đến 50% giá trị thẻ nạp dành các khách hàng trả trước nhận tin nhắn và thỏa điều kiện. Chương trình khuyến mãi lần này được áp dụng ở một số tỉnh nhất định, nhằm mục đích hỗ trợ cho các thuê bao nạp nhiều năng lượng để thỏa mái dùng các dịch vụ tiện ích mà nhà mạng cung cấp.
+
+Khuyến mãi Mobifone tặng 50% thẻ nạp ngày 15/2
+- Thời gian nạp thẻ: Trong ngày 15/02/2017.
+- Phạm vi triển khai: Chỉ được áp dụng tại các tỉnh/thành gồm Đà Nẵng, TP Hồ Chí Minh, Quảng Trị, Thừa Thiên Huế, Quảng Nam, Quảng Ngãi, Bình Định, Phú Yên, Hải Phòng, Quảng Ninh, Hải Dương, Thái Bình, Hưng Yên, Bắc Ninh, Bắc Giang, Lạng Sơn, Thái Nguyên, Bắc Cạn, Tuyên Quang, Cao Bằng, Hà Giang, Kon Tum, Gia Lai, Đắc Lắc, Đắc Nông và Khánh Hòa.
+- Đối tượng và điều kiện tham gia: Các thuê bao cần thỏa mãn đồng thời những yêu cầu sau đây:
++ Nhận được tin nhắn mời tham gia khuyến mãi từ tổng đài.
++ Trong thời gian từ ngày 07/02 đến 13/02/2017, tổng tiêu dùng tất cả các loại tài khoản của thuê bao đạt mức à nhà mạng đưa ra (mức cước cụ thể sẽ được đính kèm trong tin nhắn gửi về mỗi thuê bao).
+[Khuyen mai nap the ngay 15/2](http://yaplog.jp/dichvudidong/archive/49):
+Khi khách hàng đạt đủ điều kiện cước hoặc hơn, Mobifone sẽ gửi tin nhắn thông báo và nhắc khách hàng nạp thẻ để được hưởng ưu đãi trong ngày 15/02/2017. Tùy vào mức độ sủ dụng, lịch sử tiêu dùng của mỗi thuê bao mà mức cước cần đạt được sẽ khác nhau. Khi nạp thẻ tham gia chương trình theo quy định của nhà mạng, khách hàng sẽ nhận được các ưu đãi như sau:
+- Tặng 50% giá trị thẻ nạp vào tài khoản khuyến mãi của thuê bao, trong đó 25% giá trị thẻ nạp được dùng cho việc gọi/nhắn tin nội mạng, 25% giá trị còn lại được dùng cho việc gọi/nhắn tin liên mạng trong nước.
+- Hoặc thuê bao sẽ nhận được 25.000đ vào tài khoản khuyến mãi KM1T khi nạp thẻ có mệnh giá từ 50.000đ trở lên.
+Lưu ý: Đây là chương trình khuyến mãi cục bộ áp dụng cho thuê bao thỏa mãn điều kiện, do vậy khách hàng chỉ có thể được hưởng ưu đãi đối với 1 thẻ nạp đầu tiên trong ngày, không phân biệt giá trị thẻ nạp.
+Hy vọng quý khách nằm trong danh sách may mắn và nhận được trọn vẹn ưu đãi mà Mobifone mang lại. Khi tài khoản dồi dào thì hãy [đăng ký 3g mobiphone](http://dangky3g.net/dang-ky-cac-goi-cuoc-3g-mobifone/) hoặc 4G Mobifone để có thể lướt net mọi lúc, mọi nơi và không bỏ sót bất kỳ tin tức nào trên mạng nhé. Thông tin thêm về chương trình, quý khách vui lòng liên hệ tổng đài Mobifone 9090 để được hỗ trợ. 
