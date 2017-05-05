@@ -10,7 +10,7 @@ Hiện Vinaphone cung cấp khá nhiều dịch vụ Vas với nội dung cực 
 - Dịch vụ 3G Vinaphone:
 Nếu thường xuyên truy cập internte trên điện thoai để xem tin tức, video giải trí hay kết nối mạng xã hội thì dịch vụ 3G Vinaphone là người bạn đồng hành không thể thiếu.  Để đăng ký 3G Vinaphone quý khách có hãy soạn tin với cú pháp: DV< tên gói> gửi 8069 sau đó soạn Y <mã xác nhận> gửi 1543 là hoàn tất.
 - Dịch vụ MCA Vinaphone: MCA Vinaphone chính là dịch vụ thông báo cuộc gọi nhỡ của nhà mạng Vinaphone, đăng ký dịch vụ này, quý khách sẽ quản lý được các cuộc gọi đến trong các trường hợp thuê bao của bạn khóa máy, mất sóng hay hỏng sim. Cú pháp đăng ký dịch vụ MCA Vina:  DV MCA gửi 8069. 
-Tham khảo: [dang ky 3g mang vinaphone]http://4gvinaphone.com.vn/cach-dang-ky-3g-vinaphone.html).
+Tham khảo: [dang ky 3g mang vinaphone](http://4gvinaphone.com.vn/cach-dang-ky-3g-vinaphone.html).
 - Dịch vụ Ringtunes: Chắc chắn bạn không muốn người thân, bạn bè của bạn mỗi khi gọi đến phải nghe những tiếng tut tut dài vô vị đúng không. Vậy thì bạn nên đăng ký dịch vụ Ringtunes Vinaphone để dành tặng họ những bản nhạc cực sôi động, đầy màu sắc mỗi khi gọi đến thuê bao của bạn. Cú pháp đăng ký dịch vụ Ringtunes: Soạn DV RBT gửi 8069. Chúc quý khách hủy dịch vụ Rinh lộc vàng Vinaphone từ 9286  thành công  và lựa chọn được dịch vụ Vinaphone thích hợp để đăng ký và trải nghiệm.
 
 Xem thêm: [Dịch vụ chặn cuộc gọi Vinaphone](http://4gvinaphone.com.vn/dich-vu-chan-cuoc-goi-call-blocking-vinaphone.html).
