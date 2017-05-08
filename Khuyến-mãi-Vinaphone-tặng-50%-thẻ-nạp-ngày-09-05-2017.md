@@ -25,5 +25,5 @@ Nạp thẻ cho tài khoản để duy trì sử dụng các dịch vụ của V
 
 Khi đã có một tài khoản như ý thì các cuộc gọi thoại, nhắn tin  của quý khách sẽ được thục hiện một cách dễ dàng và thoải mái. Ngoài ra một tài khoản đầy ắp năng lượng cũng sẽ tạo điều kiện để các thuê bao đăng ký dịch vụ tiện ích mình yêu thích để trải nghiệm.
 
-Tham gia đăng ký 3G Vinaphone với gói cước Max trọn gói là một gợi ý hoàn hảo cho các thuê bao đang có nhu cầu truy cập 3G thường xuyên nhưng vẫn muốn tiết kiệm chi phí sau khuyến mãi. Gói 3G Max Vinaphone mang đến ưu đãi 600MB data/ tháng với cước đăng ký chỉ 70,000đ sẽ giúp các thuê bao lướt web thoái mái và tận hưởng trọn vẹn tiện ích mà dịch vụ mang lại.
+Tham gia đăng ký 3G Vinaphone với gói cước Max trọn gói là một gợi ý hoàn hảo cho các thuê bao đang có nhu cầu truy cập 3G thường xuyên nhưng vẫn muốn tiết kiệm chi phí sau khuyến mãi. Với ưu đãi 600MB data/ tháng với cước đăng ký [gói mimax vinaphone](http://4gvinaphone.com.vn/dang-ky-goi-cuoc-max-vinaphone.html) chỉ 70,000đ sẽ giúp các thuê bao lướt web thoái mái và tận hưởng trọn vẹn tiện ích mà dịch vụ mang lại.
 Hãy tranh thủ tham gia nạp thẻ trong chương trình khuyến mãi 50% thẻ nạp Vinaphone ngày vàng 9/5 để có một tài khoản kếch xù và thoải mái tận hưởng các dịch vụ tiện ích cho di động hấp dẫn của Vinaphone quý khách nhé.
