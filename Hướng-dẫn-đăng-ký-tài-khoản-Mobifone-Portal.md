@@ -22,3 +22,5 @@ Vậy là chỉ với vài click chuột đơn giản bạn đã có được m�
 Hy vọng quý khách hàng sẽ [đăng ký tài khoản Mobifone Portal](https://dangky3g.net/hướng-dẫn-đăng-ký-tài-khoản-mobifone-portal/) thành công ngay lần đầu tiên sau khi tham khảo bài hướng dẫn chi tiết trên đây!
 
 Ngoài ra bạn đừng quên đăng ký thêm 1 gói cước 3G Mobifone để có thể thoải mái truy cập mạng phục vụ cho các nhu cầu của công việc và giải trí với chi phí tiết kiệm.
+
+Xem thêm: http://dangky3g.net/cach-doi-sim-4g-mobifone-tai-nha.
