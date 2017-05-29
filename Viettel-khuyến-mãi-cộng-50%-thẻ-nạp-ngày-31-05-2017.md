@@ -6,7 +6,7 @@ Khuyến mãi Viettel tặng 50% giá trị thẻ nạp ngày 31-05-2017
 
 - Thời gian triển khai:  Từ 00h:00:00 đến 23h:59:59 ngày 31/05/2017.
 
-- Đối tượng khuyến mãi: Khách hàng di động hòa mạng các gói trả trước của Viettel đang hoạt động hai chiều, bị khóa chiều đang chờ nạp thẻ.
+- Đối tượng khuyến mãi: Khách hàng di động hòa mạng các gói trả trước của [Viettel](https://dangky3g.net/viettel/) đang hoạt động hai chiều, bị khóa chiều đang chờ nạp thẻ.
 
 - Phạm vi khuyến mãi : Toàn quốc.
 
