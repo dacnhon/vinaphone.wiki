@@ -1,4 +1,4 @@
-Viettel khuyến mãi 50% thẻ nạp ngày 31/5 là chương trình khuyến mãi ngày vàng trên cả nước dành cho tất cả khách hàng trả trước. Khi tham gia khuyến mãi nạp thẻ Viettel ngày 31/5/2017 thành công sẽ giúp khách hàng có thêm chi phí sử dụng các dịch vụ mà nhà mạng Viettel đang cung cấp.
+[Viettel khuyến mãi 50% thẻ nạp ngày 31/5](https://medium.com/@tongdaiviettel/viettel-khuy%E1%BA%BFn-m%C3%A3i-c%E1%BB%99ng-50-gi%C3%A1-tr%E1%BB%8B-th%E1%BA%BB-n%E1%BA%A1p-ng%C3%A0y-31-5-7531f1eaefad) là chương trình khuyến mãi ngày vàng trên cả nước dành cho tất cả khách hàng trả trước. Khi tham gia khuyến mãi nạp thẻ Viettel ngày 31/5/2017 thành công sẽ giúp khách hàng có thêm chi phí sử dụng các dịch vụ mà nhà mạng Viettel đang cung cấp.
 
 
 
