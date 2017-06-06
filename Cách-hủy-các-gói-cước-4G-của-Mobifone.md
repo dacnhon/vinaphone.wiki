@@ -11,7 +11,7 @@ Các bạn có thể hủy các gói cước 4G Mobifone cho thuê bao đang s�
 - Đến đây, các bạn sẽ nhận được tin nhắn từ hệ thống với nội dung yêu cầu xác nhận hủy, các bạn soạn: Y gửi 999 để xác nhận và hoàn tất quá trình hủy gói cước 4G Mobifone đang sử dụng.
 
 Hiện tại, có rất nhiều gói cước 4G Mobifone với ưu đãi và cước phí khác nhau đang được Mobifone triển khai và tất nhiên cú pháp hủy của từng gói cũng rất khác nhau.
-Để có thể nhanh chóng hủy gói cước 4G Mobifone đang sử dụng đồng thời tiện cho việc chọn một gói cước 4G Mobifone khác để đăng ký, bạn có thể tham khảo thông tin chi tiết của từng gói cước 4G Mobifone sau đây:
+Để có thể nhanh chóng hủy gói cước 4G Mobifone đang sử dụng đồng thời tiện cho việc chọn một gói cước 4G Mobifone khác để [dk 4g mobi](http://dichvumobile.vn/dang-ky-cac-goi-cuoc-4g-mobifone.html), bạn có thể tham khảo thông tin chi tiết của từng gói cước 4G Mobifone sau đây:
 
 Tên gói	Cước phí 	  Ưu đãi 	                                                  Cú pháp đăng ký 	              Cú pháp hủy 
 
