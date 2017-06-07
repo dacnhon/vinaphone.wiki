@@ -28,7 +28,7 @@ Thời gian triển khai: Trong ngày vàng 9/6/2017.
 
 Hình thức nạp thẻ khuyến mãi: Không giới hạn, áp dụng cho tất cả các hình thức nạp thẻ hiện hành bao gồm nạp thẻ trực tuyến, nạp thẻ cào giấy hoặc nạp tại cửa hàng.
 
-Khi tài khoản chính và tài khoản khuyến mãi đã đầy ắp năng lượng các thuê bao sẽ thoải mái gọi thoại với bạn bè, người thân hay tham gia các gói 4G Vinaphone để làm việc, giải trí hay học tập mỗi ngày không bị giới hạn không gian và thời gian.
+Khi tài khoản chính và tài khoản khuyến mãi đã đầy ắp năng lượng các thuê bao sẽ thoải mái gọi thoại với bạn bè, người thân hay tham gia các gói [4G Vinaphone](http://www.3gvinaphone.pro.vn/2016/11/dang-ky-4g-vinaphone.html) để làm việc, giải trí hay học tập mỗi ngày không bị giới hạn không gian và thời gian.
 
 Chương trình khuyến mãi 50% giá trị thẻ nạp Vinaphone ngày 9/6 chắc chắn sẽ tạo động lực để các thuê bao gia tăng tài khoản cho dế cưng, nạp càng nhiều, ưu đãi càng lớn.
 Chúc quý khách tham gia [khuyến mãi Vinaphone 9/6/2017](http://4gvinaphone.com.vn/khuyen-mai-50-vinaphone-ngay-962017.html) thành công và có một tài khoản như ý sau khuyến mãi.
