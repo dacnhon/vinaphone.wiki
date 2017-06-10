@@ -5,7 +5,7 @@ Cách hủy gói Max của Vinaphone
 
 - Trước khi tiến hành hủy gói 3G Max hay bất kỳ môt gói 3G nào của Vinaphone, bạn hãy kiểm tra thông tin gói cước và dung lượng data còn lại của gói để chắc chắn hủy đúng cú pháp và không lãng phí dung lượng data nếu chưa sử dụng hết.
 
-- Để kiểm tra thông tin gói Max và dung ượng data còn lại của gói, bạn soạn tin nhắn: DATA gửi 888 nhé. Sau khi gửi tin nhắn thành công, hệ thống sẽ trả về các thông tin sau:
+- Để kiểm tra thông tin gói Max và dung ượng data còn lại của gói, bạn soạn tin nhắn: DATA gửi 888 nhé. Sau khi gửi tin nhắn thành công, hệ thống sẽ trả về các thông tin [dang ki 3g vina](http://www.3gvinaphone.pro.vn/2015/08/dang-ky-3g-vinaphone.html) sau:
 
 + Tên gói cước.
 
