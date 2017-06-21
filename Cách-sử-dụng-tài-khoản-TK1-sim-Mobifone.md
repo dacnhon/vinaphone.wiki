@@ -6,7 +6,7 @@ Cách nạp tiền từ tài khoản TK1 sim Mobifone
 - Đối tượng sử dụng : Khách hàng Mobifone bao gồm thuê bao trả trước và thuê bao trả sau đang hoạt động.
 Tính năng của tài khoản TK1 sim Mobifone:
 
-- Tài khoản TK1 không phải là tài khoản khuyến mãi mà đây là tài khoản nguyên giá có tính năng giúp các thuê bao lưu trữ tiền để chuyển sang tài khoản chính khi thuê bao Mobifone có nhu cầu sử dụng.
+- Tài khoản TK1 không phải là tài khoản khuyến mãi mà đây là tài khoản nguyên giá có tính năng giúp các thuê bao lưu trữ tiền để chuyển sang tài khoản chính khi thuê bao [Mobifone](https://dangky3g.net/mobifone/) có nhu cầu sử dụng.
 
 - Khách hàng có thể sử dụng tài khoản nguyên giá này để chuyển sang tài khoản chính và hưởng khuyến mãi tặng 50% giá trị thẻ nạp hoặc 100% giá trị thẻ nạp khi Mobifone triển khai các chương trình khuyến mãi.
 
@@ -26,7 +26,7 @@ Nạp tiền vào tài khoản: Bấm *125*mã thẻ# phím gọi.
 
 Kiểm tra số dư tài khoản: Bấm *127#OK.
 
-Những lợi ích khi sử dụng tài khoản TK1 của Mobifone:
+Những lợi ích khi sử dụng [tk TK1 Mobi](http://www.imfaceplate.com/Tongdaiviettel/cch-s-dng-ti-khon-tk1-ca-mobifone):
 
 Đối với nhiều thuê bao tài khoản TK1 có thể còn khá xa lạ, tuy nhiên nếu nắm rõ tính năng và biết cách sử dụng hợp lý thì tài khoản TK1 sẽ mang đến cho bạn rất nhiều lợi ích thiết thực trong quá trình sử dụng dịch vụ di động của Mobifone.
 
