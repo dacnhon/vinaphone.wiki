@@ -7,7 +7,7 @@ Trong thời gian chương trình khuyến mãi ngày vàng 3.7 của Mobifone d
 
 + Số tiền khuyến mãi cộng 25% vào tài khoản KM2 và 25% còn lại cộng vào tài khoản KM3.
 
-+ Mệnh giá thẻ và số lần nạp nhận khuyến mãi trong ngày 3/7 không giới hạn nên bạn có thể thỏa thích nạp thẻ và sở hữu một số dư tài khoản như mong muốn.
++ Mệnh giá thẻ và số lần nạp nhận [km mobi 3/7](https://tuvanmobile.tumblr.com/post/162460974335/mobifone-khuy%E1%BA%BFn-m%C3%A3i-c%E1%BB%99ng-50-gi%C3%A1-tr%E1%BB%8B-th%E1%BA%BB-n%E1%BA%A1p-ng%C3%A0y) không giới hạn nên bạn có thể thỏa thích nạp thẻ và sở hữu một số dư tài khoản như mong muốn.
 
 Sau khi thao tác nạp thẻ được thực hiện thành công, khách hàng có thể bấm *101# nhấn OK để kiểm tra xem tài khoản chính, tài khoản khuyến mãi đã được cộng tiền chưa. Trường hợp thấy số dư tài khoản không thay đổi, khách hàng hãy liên hệ ngay đến tổng đài Mobifone - 9090 của nhà mạng để được điện thoại viên hỗ trợ kiểm tra lại và giải quyết.
 
