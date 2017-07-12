@@ -1,4 +1,4 @@
-Cài đặt 4G Mobifone cho thiết bị và đăng ký dịch vụ 4G cho thuê bao là 2 bước cần thiết để bắt đầu sử dụng mạng internet 4G trên di động. Tuy nhiên, một vài khách hàng đã đăng ký dịch vụ 4g Mobifone thành công nhưng chưa biết làm thế nào để cài cấu hình 4G cho thiết bị. Bài viết sau đây, dichvumobile sẽ hướng dẫn cách cài đặt 4G Mobifone miễn phí nhé.
+Cài đặt [4G Mobifone](http://dichvumobile.vn/dang-ky-cac-goi-cuoc-4g-mobifone.html) cho thiết bị và đăng ký dịch vụ 4G cho thuê bao là 2 bước cần thiết để bắt đầu sử dụng mạng internet 4G trên di động. Tuy nhiên, một vài khách hàng đã đăng ký dịch vụ 4g Mobifone thành công nhưng chưa biết làm thế nào để cài cấu hình 4G cho thiết bị. Bài viết sau đây, dichvumobile sẽ hướng dẫn cách cài đặt 4G Mobifone miễn phí nhé.
 
 
 Hướng dẫn cài đặt 4G Mobifone nhanh
@@ -7,11 +7,11 @@ Cài đặt 4G Mobifone rất đơn giản, bạn chỉ cần bỏ ra vài phút
 
 Các bước kiểm tra điện thoại có hỗ trợ 4G hay không.
 
-- Kiểm tra điện thoại có hỗ trợ mạng 4G hay không rất đơn giản, bạn thực hiện kiểm tra theo thức tự các bước như sau:
+- Kiểm tra điện thoại có hỗ trợ [cac goi 4G Mobifone](https://dangky3g.net/cac-goi-cuoc-4g-mobifone/) hay không rất đơn giản, bạn thực hiện kiểm tra theo thức tự các bước như sau:
 
 + Bước 1: Lấy số IMEI của máy bằng cách bấm  *#06#. Nếu bạn đã biết số IMEI máy điện thoại của mình thì có thể bỏ qua bước này.
 
-+ Bước 2: Check số IMEI bằng cách truy cập vào www.imei.info điền số IMEI và kiểm tra.
++ Bước 2: Check số IMEI bằng cách truy cập vào imei.info điền số IMEI và kiểm tra.
 
 + Bước 3: Kiểm tra thông tin: Khi thực hiện Check IMEI bạn sẽ được cung cấp chi tiết thông tin về máy điện thoại đang sử dụng, bạn kiểm tra nếu có dòng thông tin LTE  và băng tần 4G thì máy của bạn có hỗ trợ 4G.
 Chi tiết cách cài đặt 4G Mobifone cho điện thoại:
@@ -28,7 +28,7 @@ Bước 2: Đăng ký 4G Mobifone:
 
 - Nếu đang phân vận không biết nên lựa chọn gói cước nào và ưu đãi các gói cước ra sao bạn có thể tham khảo thông tin cụ thể về các gói như sau:
 Bước 3: Bật cấu hình 4G Mobifone trên điện thoại.
-- Nhiều thuê bao đã đăng ký 4G của Mobifone  thành công, tuy nhiên không truy cập được mạng 4G do không bật cấu hình 4G Mobifone trên máy điện thoại, để truy cập mạng 4G Mobifone bạn cần thực hiện bật cấu hình 4G trên máy.
+- Nhiều thuê bao đã đăng ký 4G của Mobifone  thành công, tuy nhiên không truy cập được mạng 4G do không bật [cai 4G](http://dichvudidong.weebly.com/blog/huong-dan-cai-at-4g-mobifone-nhanh) Mobifone trên máy điện thoại, để truy cập mạng 4G Mobifone bạn cần thực hiện bật cấu hình 4G trên máy.
 
 - Mỗi dòng máy sẽ có cách bật cấu hình 4G Mobifone khác nhau Dichvumobile.vn sẽ hướng dẫn bạn bật 4G trên các dòng điện thoại thông dụng nhất tại Việt Nam các bạn hãy theo dõi và thực hiện theo nhé.
 
@@ -47,4 +47,4 @@ Cách cài đặt 4G Mobifone trên các dòng điện thoại:
 
 - Sau khi bật cấu hình 4G Mobifone trên máy bạn có thể thoải mái truy cập mạng 4G để sử dụng cho các nhu cầu cá nhân suốt 30 ngày với tốc độ truy cập đỉnh cao, mạng 4G Mobifone chắn chắn sẽ mang đến cho bạn những trải nghiệm mới mẻ và thú vị.
 
-Hy vọng với hướng dẫn cài đặt 4G Mobifone mà dichvumobile vừa thông tin qua bài viết, các thuê bao Mobifone sẽ dễ dàng cài đặt 4G Mobifone thành công để tận hưởng những tiện ích tuyệt với mà dịch vụ mạng này mang lại.
+Hy vọng với hướng dẫn [cấu hình 4G Mobifone](http://dichvumobile.vn/cach-cai-dat-4g-mobifone.html) mà dichvumobile vừa thông tin qua bài viết, các thuê bao Mobifone sẽ dễ dàng cài đặt 4G Mobifone thành công để tận hưởng những tiện ích tuyệt với mà dịch vụ mạng này mang lại.
