@@ -7,7 +7,7 @@ Khách hàng sau khi tìm hiểu về gói cước có nhu cầu đăng ký hãy
 
 - Soạn tin nhắn: DKV MIU90 gửi 9084 (miễn phí tin nhắn).
 
-Sau khi hệ thống xác nhận thuê bao đã đăng kýgói Miu90 thành công thì các ưu đãi từ gói MIU90 Mobifone sẽ được cộng vào tài khoản data của các bạn rồi đấy.
+Sau khi hệ thống xác nhận thuê bao đã đăng kýgói Miu90 thành công thì các ưu đãi từ gói MIU90 [Mobifone](https://dangky3g.net/mobifone) sẽ được cộng vào tài khoản data của các bạn rồi đấy.
 
 Thông tin gói cước Miu90 Mobifone:
 
