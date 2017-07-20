@@ -11,7 +11,7 @@ Cách đăng ký gói cước M120 Mobifone
 
 - Ưu đãi data: Tặng 3GB data tốc độ cao.
 
-Xem thêm: [Dang ky goi bmiu mobifone](dang ky goi bmiu mobifone) trọn gói.
+Xem thêm: [Dang ky goi bmiu mobifone](http://dichvumobile.vn/dang-ky-3g-goi-bmiu-cho-mobifone.html) trọn gói.
 
 Lưu ý khi đăng ký gói cước M120 Mobifone:
 
