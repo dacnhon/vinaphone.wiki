@@ -20,7 +20,7 @@ thành công. Trường hợp đến thời điểm gia hạn mà tài khoản k
 
 - Để kiểm tra dung lượng data tốc độ cao còn lại của gói bạn hãy soạn tin nhắn với cú pháp: KT DATA gửi 999.
 
-- Khi sử dụng hết data ưu đãi từ [dk M120 Mobi](https://dacnhon.tumblr.com/post/163197507729/c%C3%BA-ph%C3%A1p-%C4%91%C4%83ng-k%C3%BD-g%C3%B3i-3g-m120-vinaphone-gi%C3%A1-r%E1%BA%BB) bạn sẽ không thể tiếp tục truy cập internet nữa, để sử dụng tiếp bạn cần đăng ký mua thêm dung lượng data tốc độ cao từ các gói bổ sung dung lượng data.
+- Khi sử dụng hết data ưu đãi từ [dk M120 Mobi](https://tuvanmobile.tumblr.com/post/163205462380/cach-dang-ky-goi-m120-cua-mobifone) bạn sẽ không thể tiếp tục truy cập internet nữa, để sử dụng tiếp bạn cần đăng ký mua thêm dung lượng data tốc độ cao từ các gói bổ sung dung lượng data.
 
 - Với ưu đãi 3GB data tốc độ cao gói cước M120 Mobifone đáp ứng tốt nhu cầu truy cập internet thường xuyên của bạn với chi phí vô cùng thân thiện.
 
