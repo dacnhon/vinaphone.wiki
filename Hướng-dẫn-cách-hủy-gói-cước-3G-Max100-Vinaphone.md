@@ -13,7 +13,7 @@ Soạn tin nhắn theo cú pháp: HUY MAX100 gửi 888.
 
 Khi tiếp nhận yêu cầu, hệ thống sẽ xóa thông tin dữ liệu gói cước trên thuê bao và gửi thông báo xác nhận bằng sms. Khách hàng hãy đợi cho đến khi nhận được tin nhắn này để đảm bảo mình đã hủy thành công gói cước nhé.
 
-Sau khi hủy gói cước Max100 Vinaphone, toàn bộ dung lượng tốc độ cao còn lại (nếu chưa sử dụng hết) sẽ bị xóa bỏ hoàn toàn. Trường hợp khách hàng tiếp tục truy cập internet, sẽ bị tính cước phát sinh vượt gói ở mức khá cao, lên đến 75đ/50KB.
+Sau khi hủy gói cước Max100 [Vinaphone](http://dichvuvinaphone.com), toàn bộ dung lượng tốc độ cao còn lại (nếu chưa sử dụng hết) sẽ bị xóa bỏ hoàn toàn. Trường hợp khách hàng tiếp tục truy cập internet, sẽ bị tính cước phát sinh vượt gói ở mức khá cao, lên đến 75đ/50KB.
 
 Ngoài ra, bất cứ khi nào phát sinh nhu cầu cần lướt web, xem phim, nghe nhạc…tốc độ cao trở lại, các gói 3G BIG DATA Vinaphone với ưu đãi dung lượng lớn sẽ là lựa chọn mà khách hàng nên sử dụng.
 
