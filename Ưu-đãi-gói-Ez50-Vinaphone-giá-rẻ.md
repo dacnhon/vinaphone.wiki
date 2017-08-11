@@ -30,4 +30,4 @@ Lưu ý về gói cước Ez50 [Vinaphone](http://4gvinaphone.com.vn/):
 - Khi không có nhu cầu sử dụng gói, khách hàng nên hủy dùng theo cú pháp sau: HUY EZ50 gửi 888.
 Ez50 Vinaphone là gói cước 3G cho sim Ezcom vô cùng thuận tiện cho các trường hợp đột xuất cần dùng tới 3G mạng Vinaphone, bởi chi phí thấp và đáp ứng nhu cầu của người dùng ngay tại chỗ. Nếu khách hàng muốn truy cập 3G không giới hạn thì có thể tham khảo thông tin các gói cước 3G trọn gói dành cho thuê bao Ezcom như: Ezmax, Ezmax100.
 
-Chúc mọi người tham gia dk Ez50 Vina](http://dichvudidong.muragon.com/entry/1.html) thành công và sử dụng hiệu quả dịch vụ 3g của Vinaphone.
+Chúc mọi người tham gia [dk Ez50 Vina](http://dichvudidong.muragon.com/entry/1.html) thành công và sử dụng hiệu quả dịch vụ 3g của Vinaphone.
