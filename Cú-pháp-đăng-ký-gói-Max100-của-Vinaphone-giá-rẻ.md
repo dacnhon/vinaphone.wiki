@@ -19,6 +19,6 @@ Gói 3G MAX100 của Vinaphone là gói dịch vụ mà khi thuê bao đăng ký
 
 Với những khách hàng có nhu cầu sử dụng internet ở mức độ trung bình, đây là gói cước phù hợp với mức chi phí vừa phải và không tốn phí phát sinh sau khi đã dùng hết dung lượng tốc độ cao. Với gói Max100 khách hàng sẽ tha hồ lướt web, chat, chơi game, giải trí với bạn bè.
 
-Mọi thông tin, mọi người vui lòng liên hệ tổng đài Vinaphone 9191 để được tư vấn. Chúc mọi người đăng ký gói Max100 Vinaphone thành công!
+Mọi thông tin, mọi người vui lòng liên hệ [hotline Vinaphone](http://sim3gkhuyenmai.com/so-tong-dai-cskh-vinaphone.html) 9191 để được tư vấn. Chúc mọi người đăng ký gói Max100 Vinaphone thành công!
 
 Xem thêm cách dk 3g vina: http://4gvinaphone.com.vn/cach-dang-ky-3g-vinaphone.html
