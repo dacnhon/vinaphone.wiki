@@ -7,7 +7,7 @@ Với những khách hàng sinh viên có nhu cầu dùng mạng thường xuyê
 
 Soạn tin nhắn: DV Tên-gói gửi 8069.
 
-Khi nhận được tin nhắn gồm mã và yêu cầu xác nhận từ hệ thống, khách hàng cần tiến hành xác nhận để hoàn tất quá trình đăng ký. Cách thao tác soạn: Y [Mã xác nhận] gửi 1543
+Khi nhận được tin nhắn gồm mã và yêu cầu xác nhận từ hệ thống, khách hàng cần tiến hành xác nhận để hoàn tất quá trình đăng ký. Cách thao tác soạn: Y [Mã xác nhận] gửi [tong dai vinaphone](http://sim3gkhuyenmai.com/so-tong-dai-cskh-vinaphone.html) 1543
 Ở thời điểm hiện tại, các gói 4G được Vinaphone cung cấp cho khách hàng sinh viên gồm có BIG70 và BIG90 Vinaphone.
 
 Gói Big70 Vinaphone:
@@ -34,7 +34,7 @@ Gói Big90 Vinaphone:
 
 Các gói 4G sinh viên Vinaphone luôn hấp dẫn người dùng bởi những lợi ích thiết thực mà nó mang lại. Nhưng muốn đăng ký sử dụng thành công các gói cước này, khách hàng cần đáp ứng được những điều kiện sau:
 
-- Sim sinh viên Vinaphone đang dùng phải được đổi sang sim 4G sinh viên.
+- Sim sinh viên [Vina](http://dichvuvinaphone.com/dang-ky-3g-vinaphone/) đang dùng phải được đổi sang sim 4G sinh viên.
 
 - Thuê bao đang sử dụng trên điện thoại có hỗ trợ kết nối 4G/4G LTE và đã bật 4G thành công.
 
