@@ -19,7 +19,7 @@ D2	        DK D2 gửi 888	  10.000đ	          2GB	          Miễn phí	      
 
 D7	        DK D7 gửi 888	   7.000đ	         1.2GB	          Miễn phí	            24h
 
-Điều kiện để đăng ký các gói 4G [Vinaphone](http://dichvuvinaphone.com/cac-goi-cuoc-3g-cua-vinaphone/) sinh viên 1 ngày:
+Điều kiện để đăng ký các gói 4G [Vinaphone](http://dichvuvinaphone.com/dang-ky-3g-vinaphone/) sinh viên 1 ngày:
 
 Tất cả các thuê bao sinh viên khi đăng ký các gói cước 4G 1 ngày cần chú ý các điều kiện cơ bản bắt buộc sau đây để được đăng ký nhận ưu đãi của nhà mạng:
 
